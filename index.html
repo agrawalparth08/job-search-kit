@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Find your next job with Claude's help</title>
+<meta name="description" content="A free step-by-step kit for beginners. Claude finds jobs, scores them and fills in the forms. You check and press Submit.">
+<style>
+:root{--ink:#15171a;--soft:#5d646c;--line:#dde0e4;--acc:#0b6e4f;--tint:#e6f2ed;--red:#b3362b}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:#fff;font:18px/1.6 -apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:760px;margin:0 auto;padding:64px 24px 96px}
+h1{font-size:46px;line-height:1.1;letter-spacing:-1px;margin:0 0 16px}
+h2{font-size:30px;line-height:1.2;margin:64px 0 12px;padding-top:28px;border-top:1px solid var(--line)}
+h3{font-size:20px;margin:32px 0 6px}
+p{margin:0 0 16px}ol,ul{padding-left:24px}li{margin:8px 0}
+video{width:100%;margin:28px 0 8px;border:1px solid var(--line)}
+.say{display:flex;gap:16px;align-items:flex-start;background:var(--tint);border-radius:14px;padding:16px 18px;margin:14px 0 20px}
+.say span{flex:1;white-space:pre-wrap;overflow-wrap:anywhere}
+button{font:600 15px/1 inherit;font-family:inherit;color:#fff;background:var(--acc);border:0;border-radius:8px;padding:11px 16px;cursor:pointer}
+button:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.soft{color:var(--soft)}.warn{color:var(--red);font-weight:600}
+table{border-collapse:collapse;width:100%}td,th{text-align:left;vertical-align:top;padding:12px 16px 12px 0;border-top:1px solid var(--line)}
+a{color:var(--acc)}
+@media(max-width:520px){h1{font-size:36px}.say{flex-direction:column}}
+@media print{button,video{display:none}h2{break-after:avoid}}
+</style></head><body><main>
+<h1>Find your next job with Claude's help</h1>
+<p>Claude finds jobs, scores them against what you want, and fills in the forms. You choose the jobs, check every answer and press Submit.</p>
+<video controls preload="metadata" src="3-walkthrough-video.mp4"></video>
+<p class="soft">Two and a half minutes. The screens in the video are simple drawings, so your Claude app will look a little different.</p>
+
+<h2>Before you start</h2>
+<ul>
+<li>The Claude desktop app for Mac or Windows, from <a href="https://claude.com/download">claude.com/download</a>. You need a paid plan for the browser, computer and schedule features.</li>
+<li>Your resume, in Word or PDF.</li>
+<li>The helper file: <a href="2-job-search-helper.zip" download>2-job-search-helper.zip</a>. Do not unzip it. If your browser unzips it for you, download it again in Chrome.</li>
+<li>If you use a work account, your company may block some of these features. A personal account is better for a job search.</li>
+</ul>
+
+<h2>Step 1. Set up once</h2>
+<ol>
+<li>Make a new folder on your computer. Name it <b>My Job Search</b>. Put your resume in it.</li>
+<li>Open the Claude app. In <b>Settings</b>, open <b>Capabilities</b> and turn on code execution and file creation, if it is off.</li>
+<li>Click <b>Plugins</b> in the sidebar, then <b>Add</b>, then <b>Upload plugin</b>. Choose <b>2-job-search-helper.zip</b>.</li>
+</ol>
+<p class="soft">If your sidebar says <b>Customize</b>, use this path: Customize, Skills, the plus sign, Create skill, Upload a skill.</p>
+<h3>Let Claude use your browser</h3>
+<p>Claude needs a browser to fill in forms. The desktop app has one built in. To use your own Chrome, install <a href="https://chromewebstore.google.com/detail/claude/fcoeoabgfenejglbffodgkkbkcdhcgfn">Claude in Chrome</a>. </p>
+<p>Before Claude fills in a form, open the approval menu at the message box and choose <b>Manually approve</b>. Claude then asks before each action. Click Allow if the action is what you expect, and Deny if it is not.</p>
+<h3>Let Claude use other apps (optional)</h3>
+<p>Computer use lets Claude work in apps such as Word or Calendar. Look in Settings under Capabilities, or under System, for <b>Enable computer use</b>. Claude asks before it uses each app. An app that you allow can open files outside your job folder, so do not allow banking or health apps.</p>
+<p><b>You are ready if</b> the helper shows in your list of plugins or skills, and your resume is in the folder.</p>
+
+<h2>Step 2. Let Claude interview you</h2>
+<p>Start a new conversation. If you see a choice between Chat and Cowork, choose <b>Cowork</b>. </p>
+<p>Now connect your folder. Click the <b>+</b> button at the message box, choose the option to add a folder, and select My Job Search. In some versions the button says <b>Work in a folder</b>. If your computer asks for permission, allow it.</p>
+<p>Then send this:</p>
+<div class="say"><span>Start my job search. Use the job-search-helper skill and my My Job Search folder. Read my resume first, then interview me one question at a time.</span></div>
+<p>There are 16 questions. Honest answers matter more than polished ones, and you can say "skip" or "I do not know". For example:</p>
+<table>
+<tr><th>Claude asks</th><th>A useful answer</th></tr>
+<tr><td>What is the lowest pay you would accept?</td><td>A little more than I earn now. I would be happy with 20% more.</td></tr>
+<tr><td>What would make you say no at once?</td><td>Working every weekend, or moving to another city.</td></tr>
+</table>
+<p style="margin-top:20px">Claude then writes two files. <b>my-job-rules</b> says what you want. <b>my-facts</b> holds the true answers for forms. Read both and tell Claude what to change.</p>
+
+<h2>Step 3. Find jobs</h2>
+<div class="say"><span>Find me jobs. Check that each one is still open, score it against my rules, and show me the best ones first.</span></div>
+<p>Claude rejects any job that breaks one of your must-haves. The others get a score out of 100. Reply with the numbers you like, such as "Prepare 1 and 3".</p>
+<p>If a score looks wrong, say why. Claude can change your rules.</p>
+<p>Found a job yourself? Copy its text and send this:</p>
+<div class="say"><span>Should I apply for this job? Score it against my rules. Here is the text:</span></div>
+
+<h2>Step 4. Apply</h2>
+<div class="say"><span>Prepare job number 1. Show me the resume and the answers before you open the form.</span></div>
+<p>Read them carefully, because an employer can ask you about any line. When you are happy, send this:</p>
+<div class="say"><span>This looks right. Fill in the form on the company's website, then stop before Submit.</span></div>
+<p>Claude leaves some parts for you: passwords, codes, personal questions, "I am not a robot" checks and boxes that accept terms. Check the form from top to bottom and press Submit. Then tell Claude:</p>
+<div class="say"><span>Submitted. Update my tracker and note when I should follow up.</span></div>
+<h3>If the job is on LinkedIn</h3>
+<p><span class="warn">Do not let Claude open or use LinkedIn.</span> LinkedIn <a href="https://www.linkedin.com/help/linkedin/answer/a1341387">bans automation tools that it has not approved</a> and can restrict your account. Fill in Easy Apply yourself with the answers that Claude writes:</p>
+<div class="say"><span>Make me a short answer sheet for LinkedIn Easy Apply. Do not open LinkedIn.</span></div>
+
+<h2>Step 5. Make it daily</h2>
+<p>Do this after your first full round, when you trust the scores.</p>
+<div class="say"><span>Set up my daily job search for 8 in the morning, Monday to Friday. Only search, score and update my tracker. Do not apply for anything.</span></div>
+<p>The search uses a folder on your computer. Keep the computer awake and the Claude app open at that time. Open the new task and check that My Job Search is attached. If you see <b>Require this computer</b>, turn it on. Then run the task once while you watch, in case Claude has a question.</p>
+<p>On any day, you can ask:</p>
+<div class="say"><span>What should I do today for my job search?</span></div>
+<p>Once a week:</p>
+<div class="say"><span>Review my job search this week. What is working, and what one thing should I change?</span></div>
+
+<h2>Stay safe</h2>
+<ul>
+<li>Never type passwords, one-time codes, ID numbers or bank details into the chat.</li>
+<li>Do not send anything untrue. If Claude writes something that is not right, tell it to take it out.</li>
+<li>If a job asks for money, or for ID or bank details before an interview, stop. It is probably a scam.</li>
+<li>Claude reads your resume, your job folder and the web pages it opens, and Anthropic processes them. Leave out anything you do not want to share.</li>
+<li>Claude can make mistakes, and some web pages try to trick AI tools. Check before you press Submit.</li>
+</ul>
+
+<h2>If something goes wrong</h2>
+<table>
+<tr><th>What you see</th><th>What to do</th></tr>
+<tr><td>Claude does not follow these steps</td><td>Send: "Use the job-search-helper skill." If that fails, upload the ZIP again.</td></tr>
+<tr><td>Claude cannot see your resume</td><td>Check that the My Job Search folder is connected to this conversation.</td></tr>
+<tr><td>A form does not fill in properly</td><td>Send: "Give me the answers in the same order as the form." Copy them in yourself.</td></tr>
+<tr><td>Too few jobs</td><td>Send: "Suggest more job titles and one rule I could make less strict."</td></tr>
+<tr><td>The daily search did not run</td><td>Check that the computer was awake and the Claude app was open.</td></tr>
+<tr><td>You come back after a break</td><td>Send: "Read my job search files and tell me where we stopped."</td></tr>
+</table>
+<p class="soft" style="margin-top:40px">Menu names and LinkedIn's rules were checked on 23 December 2026. They can change. This is a personal project and is not made or approved by Anthropic or LinkedIn.</p>
+</main>
+<script>
+document.querySelectorAll('.say').forEach(function(d){var b=document.createElement('button');b.textContent='Copy';b.onclick=function(){var s=d.querySelector('span'),ok=function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},1500)},old=function(){var r=document.createRange();r.selectNodeContents(s);var g=getSelection();g.removeAllRanges();g.addRange(r);if(document.execCommand('copy'))ok()};if(navigator.clipboard)navigator.clipboard.writeText(s.textContent).then(ok,old);else old()};d.appendChild(b)});
+</script></body></html>
