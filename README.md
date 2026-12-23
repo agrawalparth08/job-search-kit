@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/agrawalparth08/job-search-kit/main/banner.png" alt="Find your next job with Claude's help. Claude finds jobs, scores them and fills in forms. You decide, check and press Submit." width="100%">
+
 # Job Search Kit
 
 A free kit that helps anyone run a job search with Claude. You do not need to be technical.
@@ -45,9 +47,14 @@ Not tested yet: uploading the ZIP in the Claude app, filling in a real form, and
 | `skill/job-search-helper/` | The source of the helper. Written by hand | Edit it, then run `sh build-kit.sh` |
 | `2-job-search-helper.zip` | The helper that people upload | Made by `build-kit.sh` |
 | `3-walkthrough-video.mp4` | The video. Drawn screens, not recordings. The voice is an AI copy of the author's own voice | The video project is not in this repository |
+| `banner.png` | The picture at the top of this page. A frame from the video | Replace the file |
 | `Job-Search-Kit.zip` | The guide, helper and video in one download | Made by `build-kit.sh` |
 
 Menu names in the guide come from Claude's help pages and public guides, checked on 23 December 2026. Check them again if the Claude app changes.
+
+## Design
+
+The page and the video use the AI Tokenomics style: cobalt, mint and dark ink on a pale dotted ground, with Bricolage Grotesque, Hanken Grotesk and JetBrains Mono from Google Fonts.
 
 ## License
 
